@@ -138,11 +138,11 @@ async function testBrowserChannel(label, launchFn) {
       const rum = await page.evaluate(() => window.__aetherTelemetry?.() ?? null);
       report.rumTelemetry = rum
         ? {
-            endpointConfigured: rum.endpointConfigured,
-            metricNames: [...new Set(rum.metrics.map((m) => m.name))],
-            errorCount: rum.errors.length,
-            transitionsCount: rum.routeTransitions.length,
-          }
+          endpointConfigured: rum.endpointConfigured,
+          metricNames: [...new Set(rum.metrics.map((m) => m.name))],
+          errorCount: rum.errors.length,
+          transitionsCount: rum.routeTransitions.length,
+        }
         : null;
       if (!rum || rum.endpointConfigured !== false || rum.errors.length !== 0 || rum.metrics.length < 1) {
         report.failures.push(`${label} RUM telemetry verification failed: ${JSON.stringify(report.rumTelemetry)}`);
@@ -345,8 +345,7 @@ async function main() {
 
   for (const r of results) {
     console.log(
-      `${r.browser}: available=${r.available}${r.version ? ` v=${r.version}` : ''}${
-        r.failures ? ` failures=${r.failures.length}` : ''
+      `${r.browser}: available=${r.available}${r.version ? ` v=${r.version}` : ''}${r.failures ? ` failures=${r.failures.length}` : ''
       }`
     );
     if (r.failures?.length) console.error(r.failures);

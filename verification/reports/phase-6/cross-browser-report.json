@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-11-30T17:23:32.418Z",
+  "testedAt": "2026-11-30T21:48:30.019Z",
   "results": [
     {
       "browser": "chromium-chrome",
@@ -211,7 +211,7 @@
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 6,
+          "imgCount": 1,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
@@ -406,18 +406,18 @@
     {
       "browser": "chromium-playwright",
       "available": false,
-      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\abdul\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1193\\chrome-win\\headless_shell.exe\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝"
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\abdul\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
     },
     {
       "browser": "firefox",
       "available": true,
-      "version": "141.0",
+      "version": "159.0",
       "mobileRoutes": [
         {
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 6,
+          "imgCount": 1,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
@@ -611,7 +611,7 @@
     {
       "browser": "webkit",
       "available": true,
-      "version": "26.0",
+      "version": "27.2",
       "mobileRoutes": [
         {
           "route": "/",
@@ -800,7 +800,8 @@
       "rumTelemetry": {
         "endpointConfigured": false,
         "metricNames": [
-          "NAVIGATION"
+          "NAVIGATION",
+          "LCP"
         ],
         "errorCount": 0,
         "transitionsCount": 1
