@@ -1,0 +1,4 @@
+# AETHER — static SPA with History API clean routes.
+# Add an absolute Sitemap directive (https://<production-domain>/sitemap.xml) when bound to a canonical host.
+User-agent: *
+Allow: /

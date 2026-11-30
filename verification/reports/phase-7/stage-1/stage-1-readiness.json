@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-11-30T17:23:55.066Z",
+  "git": {
+    "initialized": false,
+    "branch": null,
+    "remotes": [],
+    "note": "Git is not initialized in this workspace; user authorization required before git init/commit/push."
+  },
+  "gitignoreUpdated": true,
+  "secretScanHits": 0,
+  "npmAuditVulnerabilities": 0,
+  "resumePdf": {
+    "path": "public/resumes/Abdalla-Elboraei-Coop-Resume-Nov-2026.pdf",
+    "bytes": 140445,
+    "sha256": "7B07E137972CBC72D4E0346AF4DD3C62DD44D67EDAC6EE0209DF7C2FCE635371",
+    "matchesExpected": true
+  },
+  "verificationResults": {
+    "githubResilience": {
+      "scenarios": 11,
+      "passed": true
+    },
+    "regression": {
+      "routes": 12,
+      "failures": 0
+    },
+    "linksAndSeo": {
+      "routes": 12,
+      "staticFiles": 9,
+      "failures": 0
+    },
+    "axe": {
+      "audits": 24,
+      "maxViolations": 0
+    },
+    "lighthouseBudgets": {
+      "mode": "live-run",
+      "entries": 8,
+      "failures": 0
+    },
+    "crossBrowser": [
+      {
+        "browser": "chromium-chrome",
+        "available": true,
+        "version": "158.0.8127.38",
+        "failures": 0,
+        "cspViolations": 0,
+        "qubiqWebgl": {
+          "canvasMounted": true,
+          "svgFallbackPresent": false,
+          "theta180": true,
+          "circuitVisible": true
+        },
+        "qubiqForcedFallback": {
+          "hasFallbackSvg": true,
+          "svgAria": "Bloch sphere state vector at theta 180 degrees, phi 0 degrees, probabilities 0% zero and 100% one",
+          "hasWebglCanvas": false,
+          "matchesReducedMotion": true,
+          "pageErrors": []
+        }
+      },
+      {
+        "browser": "chromium-msedge",
+        "available": true,
+        "version": "158.0.4370.45",
+        "failures": 0,
+        "cspViolations": 0,
+        "qubiqWebgl": {
+          "canvasMounted": true,
+          "svgFallbackPresent": false,
+          "theta180": true,
+          "circuitVisible": true
+        },
+        "qubiqForcedFallback": {
+          "hasFallbackSvg": true,
+          "svgAria": "Bloch sphere state vector at theta 180 degrees, phi 0 degrees, probabilities 0% zero and 100% one",
+          "hasWebglCanvas": false,
+          "matchesReducedMotion": true,
+          "pageErrors": []
+        }
+      },
+      {
+        "browser": "chromium-playwright",
+        "available": false,
+        "version": null,
+        "failures": null,
+        "cspViolations": null,
+        "qubiqWebgl": null,
+        "qubiqForcedFallback": null
+      },
+      {
+        "browser": "firefox",
+        "available": true,
+        "version": "141.0",
+        "failures": 0,
+        "cspViolations": 0,
+        "qubiqWebgl": {
+          "canvasMounted": true,
+          "svgFallbackPresent": false,
+          "theta180": true,
+          "circuitVisible": true
+        },
+        "qubiqForcedFallback": {
+          "hasFallbackSvg": true,
+          "svgAria": "Bloch sphere state vector at theta 180 degrees, phi 0 degrees, probabilities 0% zero and 100% one",
+          "hasWebglCanvas": false,
+          "matchesReducedMotion": true,
+          "pageErrors": []
+        }
+      },
+      {
+        "browser": "webkit",
+        "available": true,
+        "version": "26.0",
+        "failures": 0,
+        "cspViolations": 0,
+        "qubiqWebgl": {
+          "canvasMounted": true,
+          "svgFallbackPresent": false,
+          "theta180": true,
+          "circuitVisible": true
+        },
+        "qubiqForcedFallback": {
+          "hasFallbackSvg": true,
+          "svgAria": "Bloch sphere state vector at theta 180 degrees, phi 0 degrees, probabilities 0% zero and 100% one",
+          "hasWebglCanvas": false,
+          "matchesReducedMotion": true,
+          "pageErrors": []
+        }
+      }
+    ]
+  }
+}

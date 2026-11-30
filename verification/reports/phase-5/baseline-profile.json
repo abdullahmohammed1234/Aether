@@ -1,0 +1,2889 @@
+{
+  "desktop-home.json": {
+    "scores": {
+      "perf": 99,
+      "a11y": 100,
+      "bp": 96,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 781,
+      "lcpMs": 881,
+      "cls": 0.0003,
+      "tbtMs": 0,
+      "siMs": 781
+    },
+    "lcpElement": "<h1 id=\"_r_2_\" class=\"mt-5 font-antonio text-[clamp(3.2rem,7vw,6.4rem)] font-bold leading-[0.88]…\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.415000244140625
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 588.1529997558594
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-H1",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,2,DIV,0,DIV,2,H1",
+        "selector": "section.relative > div.relative > div.flex > h1#_r_2_",
+        "boundingRect": {
+          "top": 247,
+          "bottom": 413,
+          "left": 48,
+          "right": 536,
+          "width": 488,
+          "height": 166
+        },
+        "snippet": "<h1 id=\"_r_2_\" class=\"mt-5 font-antonio text-[clamp(3.2rem,7vw,6.4rem)] font-bold leading-[0.88]…\">",
+        "nodeLabel": "ABDALLA ELBORAEI"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 296
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 84
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 33080
+      }
+    ],
+    "longTasks": [],
+    "topNet": [
+      {
+        "url": "/src/assets/images/scan_page_track2give.png",
+        "type": "Image",
+        "transfer": 123358,
+        "size": 123089,
+        "start": 607,
+        "end": 618,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/dashboard_page_track2give.png",
+        "type": "Image",
+        "transfer": 100193,
+        "size": 99926,
+        "start": 412,
+        "end": 417,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 14,
+        "end": 29,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/ai_chef_page_track2give.png",
+        "type": "Image",
+        "transfer": 72199,
+        "size": 71932,
+        "start": 607,
+        "end": 623,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 372,
+        "end": 473,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/hybrid_closing_horizon_1795907837146.webp",
+        "type": "Image",
+        "transfer": 45842,
+        "size": 45574,
+        "start": 378,
+        "end": 383,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 371,
+        "end": 460,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 371,
+        "end": 473,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/landing_page_track2give.jpg",
+        "type": "Image",
+        "transfer": 29060,
+        "size": 28792,
+        "start": 607,
+        "end": 613,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 371,
+        "end": 464,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 371,
+        "end": 440,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 16,
+        "end": 22,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      },
+      {
+        "entity": "GitHub",
+        "transfer": 3573,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 167
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 88
+      },
+      {
+        "group": "Other",
+        "ms": 65
+      },
+      {
+        "group": "Rendering",
+        "ms": 22
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 4
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 1
+      }
+    ]
+  },
+  "desktop-worlds-cyber-seb-shop.json": {
+    "scores": {
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 506,
+      "lcpMs": 854,
+      "cls": 0.0005,
+      "tbtMs": 0,
+      "siMs": 570
+    },
+    "lcpElement": "<img alt=\"Brass padlock resting on a laptop keyboard under red and green security li…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_cyberseb_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 3.728000244140625
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 292.4589997558594
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 3.948
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 297.571
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 407,
+          "bottom": 1085,
+          "left": 65,
+          "right": 1270,
+          "width": 1205,
+          "height": 678
+        },
+        "snippet": "<img alt=\"Brass padlock resting on a laptop keyboard under red and green security li…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_cyberseb_conceptual.webp\">",
+        "nodeLabel": "Brass padlock resting on a laptop keyboard under red and green security lighting"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 304
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 83
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44786
+      }
+    ],
+    "longTasks": [],
+    "topNet": [
+      {
+        "url": "/src/assets/images/socreboard_interface_cyber-seb_shop.png",
+        "type": "Image",
+        "transfer": 128572,
+        "size": 128303,
+        "start": 581,
+        "end": 585,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/plate_cyberseb_conceptual.webp",
+        "type": "Image",
+        "transfer": 110744,
+        "size": 110474,
+        "start": 296,
+        "end": 299,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 14,
+        "end": 28,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 582,
+        "end": 620,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 279,
+        "end": 348,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 581,
+        "end": 608,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 278,
+        "end": 352,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 278,
+        "end": 314,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 16,
+        "end": 22,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 17,
+        "end": 22,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 16,
+        "end": 21,
+        "status": 200
+      },
+      {
+        "url": "/assets/CaseStudyPage-BwmJgHa7.js",
+        "type": "Script",
+        "transfer": 5565,
+        "size": 21134,
+        "start": 238,
+        "end": 243,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 81
+      },
+      {
+        "group": "Other",
+        "ms": 47
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 35
+      },
+      {
+        "group": "Rendering",
+        "ms": 7
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 3
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 1
+      }
+    ]
+  },
+  "desktop-worlds-eventforge.json": {
+    "scores": {
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 515,
+      "lcpMs": 839,
+      "cls": 0.0005,
+      "tbtMs": 0,
+      "siMs": 587
+    },
+    "lcpElement": "<img alt=\"Elegantly prepared banquet table with floral centerpiece representing loca…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_eventforge_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.636
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 321.607
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 3.79
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 298.264
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 439,
+          "bottom": 1117,
+          "left": 65,
+          "right": 1270,
+          "width": 1205,
+          "height": 678
+        },
+        "snippet": "<img alt=\"Elegantly prepared banquet table with floral centerpiece representing loca…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_eventforge_conceptual.webp\">",
+        "nodeLabel": "Elegantly prepared banquet table with floral centerpiece representing local eve…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 321
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 84
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 45208
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "Unattributable",
+        "duration": 63,
+        "start": 178
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/plate_eventforge_conceptual.webp",
+        "type": "Image",
+        "transfer": 102320,
+        "size": 102050,
+        "start": 326,
+        "end": 329,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 91,
+        "end": 109,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 614,
+        "end": 657,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 312,
+        "end": 375,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 614,
+        "end": 646,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 311,
+        "end": 380,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 311,
+        "end": 346,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 94,
+        "end": 102,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 94,
+        "end": 102,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 92,
+        "end": 100,
+        "status": 200
+      },
+      {
+        "url": "/assets/CaseStudyPage-BwmJgHa7.js",
+        "type": "Script",
+        "transfer": 5565,
+        "size": 21134,
+        "start": 269,
+        "end": 273,
+        "status": 200
+      },
+      {
+        "url": "/assets/MsaEcosystemVisualization-BxI-3Y_E.js",
+        "type": "Script",
+        "transfer": 3892,
+        "size": 9471,
+        "start": 269,
+        "end": 273,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Other",
+        "ms": 126
+      },
+      {
+        "group": "Style & Layout",
+        "ms": 90
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 32
+      },
+      {
+        "group": "Rendering",
+        "ms": 7
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 3
+      },
+      {
+        "group": "Garbage Collection",
+        "ms": 2
+      }
+    ]
+  },
+  "desktop-worlds-qubiq.json": {
+    "scores": {
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 507,
+      "lcpMs": 873,
+      "cls": 0.0171,
+      "tbtMs": 0,
+      "siMs": 579
+    },
+    "lcpElement": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.09
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 571.874
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,1,DIV,0,DIV,2,P",
+        "selector": "div.mx-auto > div.mt-8 > div.lg:col-span-8 > p.mt-4",
+        "boundingRect": {
+          "top": 286,
+          "bottom": 382,
+          "left": 48,
+          "right": 863,
+          "width": 815,
+          "height": 96
+        },
+        "snippet": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+        "nodeLabel": "An AI-powered interactive quantum computing learning platform designed to make …"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 304
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 84
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/three-BXRN6v6X.js",
+        "total": 130751,
+        "wasted": 57693
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 45051
+      }
+    ],
+    "longTasks": [],
+    "topNet": [
+      {
+        "url": "/assets/three-BXRN6v6X.js",
+        "type": "Script",
+        "transfer": 131106,
+        "size": 531577,
+        "start": 263,
+        "end": 281,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 14,
+        "end": 26,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 562,
+        "end": 623,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 249,
+        "end": 323,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 561,
+        "end": 596,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 249,
+        "end": 328,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 248,
+        "end": 290,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 15,
+        "end": 23,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 17,
+        "end": 23,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSvfedN62Zw.woff2",
+        "type": "Font",
+        "transfer": 9335,
+        "size": 9308,
+        "start": 563,
+        "end": 623,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwgknk-6nFg.woff2",
+        "type": "Font",
+        "transfer": 6827,
+        "size": 6800,
+        "start": 563,
+        "end": 626,
+        "status": 200
+      },
+      {
+        "url": "/assets/QubiqInteractiveLab-DGcFUvF8.js",
+        "type": "Script",
+        "transfer": 6821,
+        "size": 21810,
+        "start": 263,
+        "end": 268,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 177320,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Other",
+        "ms": 467
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 226
+      },
+      {
+        "group": "Style & Layout",
+        "ms": 89
+      },
+      {
+        "group": "Rendering",
+        "ms": 28
+      },
+      {
+        "group": "Garbage Collection",
+        "ms": 2
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 2
+      }
+    ]
+  },
+  "desktop-worlds-sfu-msa-platform.json": {
+    "scores": {
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 497,
+      "lcpMs": 797,
+      "cls": 0.0006,
+      "tbtMs": 0,
+      "siMs": 519
+    },
+    "lcpElement": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.782
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 544.433
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,1,DIV,0,DIV,2,P",
+        "selector": "div.mx-auto > div.mt-8 > div.lg:col-span-8 > p.mt-4",
+        "boundingRect": {
+          "top": 286,
+          "bottom": 382,
+          "left": 48,
+          "right": 863,
+          "width": 815,
+          "height": 96
+        },
+        "snippet": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+        "nodeLabel": "An integrated organizational platform with 11 interconnected applications suppo…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 284
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 84
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44278
+      }
+    ],
+    "longTasks": [],
+    "topNet": [
+      {
+        "url": "/src/assets/images/admin_dashboard_sfumsa.png",
+        "type": "Image",
+        "transfer": 181852,
+        "size": 181583,
+        "start": 533,
+        "end": 540,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/connect_interface_sfumsa.png",
+        "type": "Image",
+        "transfer": 181768,
+        "size": 181499,
+        "start": 533,
+        "end": 540,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/ems_interface_sfumsa.png",
+        "type": "Image",
+        "transfer": 113254,
+        "size": 112985,
+        "start": 534,
+        "end": 544,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 15,
+        "end": 29,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 535,
+        "end": 569,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 216,
+        "end": 279,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 534,
+        "end": 561,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 216,
+        "end": 274,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 216,
+        "end": 270,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 17,
+        "end": 23,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 18,
+        "end": 24,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 16,
+        "end": 23,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 92
+      },
+      {
+        "group": "Other",
+        "ms": 48
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 37
+      },
+      {
+        "group": "Rendering",
+        "ms": 9
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 2
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 1
+      }
+    ]
+  },
+  "desktop-worlds-track2give.json": {
+    "scores": {
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 500,
+      "lcpMs": 1015,
+      "cls": 0.0006,
+      "tbtMs": 0,
+      "siMs": 558
+    },
+    "lcpElement": "<img alt=\"Fresh market produce arranged in baskets, illustrating surplus food tracki…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_track2give_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 3.872
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 256.821
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 4.789
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 307.443
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 439,
+          "bottom": 1117,
+          "left": 65,
+          "right": 1270,
+          "width": 1205,
+          "height": 678
+        },
+        "snippet": "<img alt=\"Fresh market produce arranged in baskets, illustrating surplus food tracki…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_track2give_conceptual.webp\">",
+        "nodeLabel": "Fresh market produce arranged in baskets, illustrating surplus food tracking an…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 291
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 84
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44669
+      }
+    ],
+    "longTasks": [],
+    "topNet": [
+      {
+        "url": "/src/assets/images/plate_track2give_conceptual.webp",
+        "type": "Image",
+        "transfer": 305204,
+        "size": 304934,
+        "start": 261,
+        "end": 265,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/scan_page_track2give.png",
+        "type": "Image",
+        "transfer": 123358,
+        "size": 123089,
+        "start": 552,
+        "end": 565,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/dashboard_page_track2give.png",
+        "type": "Image",
+        "transfer": 100193,
+        "size": 99926,
+        "start": 552,
+        "end": 565,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 35,
+        "end": 49,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/ai_chef_page_track2give.png",
+        "type": "Image",
+        "transfer": 72199,
+        "size": 71932,
+        "start": 552,
+        "end": 572,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 553,
+        "end": 590,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 241,
+        "end": 308,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 553,
+        "end": 582,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/landing_page_track2give.jpg",
+        "type": "Image",
+        "transfer": 29060,
+        "size": 28792,
+        "start": 551,
+        "end": 559,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 241,
+        "end": 308,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 241,
+        "end": 314,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 37,
+        "end": 45,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 80
+      },
+      {
+        "group": "Other",
+        "ms": 75
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 33
+      },
+      {
+        "group": "Rendering",
+        "ms": 6
+      },
+      {
+        "group": "Garbage Collection",
+        "ms": 3
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 2
+      }
+    ]
+  },
+  "mobile-home.json": {
+    "scores": {
+      "perf": 86,
+      "a11y": 100,
+      "bp": 96,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 2444,
+      "lcpMs": 3698,
+      "cls": 0.0411,
+      "tbtMs": 35,
+      "siMs": 2444
+    },
+    "lcpElement": "<p class=\"mt-5 max-w-lg text-sm leading-[1.8] text-[#B7C0D0] md:text-[15px] md:leadi…\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.727
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 416.576
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,2,DIV,0,DIV,4,P",
+        "selector": "section.relative > div.relative > div.flex > p.mt-5",
+        "boundingRect": {
+          "top": 352,
+          "bottom": 478,
+          "left": 20,
+          "right": 392,
+          "width": 372,
+          "height": 126
+        },
+        "snippet": "<p class=\"mt-5 max-w-lg text-sm leading-[1.8] text-[#B7C0D0] md:text-[15px] md:leadi…\">",
+        "nodeLabel": "Software developer and Computing Science (Software Systems) student at Simon Fr…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 847
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 33407
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "/",
+        "duration": 190,
+        "start": 710
+      },
+      {
+        "url": "Unattributable",
+        "duration": 105,
+        "start": 604
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "duration": 85,
+        "start": 3460
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/dashboard_page_track2give.png",
+        "type": "Image",
+        "transfer": 100193,
+        "size": 99926,
+        "start": 369,
+        "end": 372,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 50,
+        "end": 67,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 331,
+        "end": 419,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 330,
+        "end": 409,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 331,
+        "end": 402,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 330,
+        "end": 409,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 329,
+        "end": 358,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 52,
+        "end": 61,
+        "status": 200
+      },
+      {
+        "url": "/assets/CinematicProjectShowcase-BsNEKLRb.js",
+        "type": "Script",
+        "transfer": 11268,
+        "size": 44301,
+        "start": 226,
+        "end": 231,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 53,
+        "end": 61,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 52,
+        "end": 58,
+        "status": 200
+      },
+      {
+        "url": "/assets/MsaEcosystemVisualization-BxI-3Y_E.js",
+        "type": "Script",
+        "transfer": 3892,
+        "size": 9471,
+        "start": 226,
+        "end": 230,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      },
+      {
+        "entity": "GitHub",
+        "transfer": 3570,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 610
+      },
+      {
+        "group": "Other",
+        "ms": 415
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 263
+      },
+      {
+        "group": "Rendering",
+        "ms": 108
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 9
+      },
+      {
+        "group": "Garbage Collection",
+        "ms": 5
+      }
+    ]
+  },
+  "mobile-worlds-cyber-seb-shop.json": {
+    "scores": {
+      "perf": 87,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 1985,
+      "lcpMs": 3839,
+      "cls": 0,
+      "tbtMs": 0,
+      "siMs": 1985
+    },
+    "lcpElement": "<img alt=\"Brass padlock resting on a laptop keyboard under red and green security li…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_cyberseb_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.115
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 271.101
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 4.279
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 299.463
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-1-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 544,
+          "bottom": 741,
+          "left": 31,
+          "right": 381,
+          "width": 350,
+          "height": 197
+        },
+        "snippet": "<img alt=\"Brass padlock resting on a laptop keyboard under red and green security li…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_cyberseb_conceptual.webp\">",
+        "nodeLabel": "Brass padlock resting on a laptop keyboard under red and green security lighting"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 839
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44786
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "Unattributable",
+        "duration": 100,
+        "start": 604
+      },
+      {
+        "url": "/worlds/cyber-seb-shop",
+        "duration": 76,
+        "start": 704
+      },
+      {
+        "url": "/worlds/cyber-seb-shop",
+        "duration": 61,
+        "start": 780
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/socreboard_interface_cyber-seb_shop.png",
+        "type": "Image",
+        "transfer": 128572,
+        "size": 128303,
+        "start": 571,
+        "end": 577,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/plate_cyberseb_conceptual.webp",
+        "type": "Image",
+        "transfer": 110744,
+        "size": 110474,
+        "start": 275,
+        "end": 279,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 47,
+        "end": 63,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 571,
+        "end": 610,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 262,
+        "end": 326,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 571,
+        "end": 598,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 262,
+        "end": 320,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 262,
+        "end": 291,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 49,
+        "end": 56,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 51,
+        "end": 58,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 49,
+        "end": 56,
+        "status": 200
+      },
+      {
+        "url": "/assets/CaseStudyPage-BwmJgHa7.js",
+        "type": "Script",
+        "transfer": 5565,
+        "size": 21134,
+        "start": 220,
+        "end": 225,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 332
+      },
+      {
+        "group": "Other",
+        "ms": 324
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 148
+      },
+      {
+        "group": "Rendering",
+        "ms": 30
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 11
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 4
+      }
+    ]
+  },
+  "mobile-worlds-eventforge.json": {
+    "scores": {
+      "perf": 88,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 1983,
+      "lcpMs": 3613,
+      "cls": 0,
+      "tbtMs": 0,
+      "siMs": 1983
+    },
+    "lcpElement": "<img alt=\"Elegantly prepared banquet table with floral centerpiece representing loca…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_eventforge_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 3.898
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 302.389
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 4.412
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 303.089
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 552,
+          "bottom": 749,
+          "left": 31,
+          "right": 381,
+          "width": 350,
+          "height": 197
+        },
+        "snippet": "<img alt=\"Elegantly prepared banquet table with floral centerpiece representing loca…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_eventforge_conceptual.webp\">",
+        "nodeLabel": "Elegantly prepared banquet table with floral centerpiece representing local eve…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 845
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 45208
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "/worlds/eventforge",
+        "duration": 65,
+        "start": 655
+      },
+      {
+        "url": "/worlds/eventforge",
+        "duration": 64,
+        "start": 720
+      },
+      {
+        "url": "Unattributable",
+        "duration": 51,
+        "start": 604
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/plate_eventforge_conceptual.webp",
+        "type": "Image",
+        "transfer": 102320,
+        "size": 102050,
+        "start": 306,
+        "end": 310,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 33,
+        "end": 47,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 607,
+        "end": 641,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 288,
+        "end": 346,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 607,
+        "end": 636,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 288,
+        "end": 351,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 288,
+        "end": 318,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 35,
+        "end": 41,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 36,
+        "end": 42,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 35,
+        "end": 40,
+        "status": 200
+      },
+      {
+        "url": "/assets/CaseStudyPage-BwmJgHa7.js",
+        "type": "Script",
+        "transfer": 5565,
+        "size": 21134,
+        "start": 251,
+        "end": 256,
+        "status": 200
+      },
+      {
+        "url": "/assets/MsaEcosystemVisualization-BxI-3Y_E.js",
+        "type": "Script",
+        "transfer": 3892,
+        "size": 9471,
+        "start": 251,
+        "end": 255,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 320
+      },
+      {
+        "group": "Other",
+        "ms": 249
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 148
+      },
+      {
+        "group": "Rendering",
+        "ms": 38
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 10
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 5
+      }
+    ]
+  },
+  "mobile-worlds-qubiq.json": {
+    "scores": {
+      "perf": 81,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 1983,
+      "lcpMs": 4275,
+      "cls": 0,
+      "tbtMs": 185,
+      "siMs": 2212
+    },
+    "lcpElement": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.101
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 696.92
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,1,DIV,0,DIV,2,P",
+        "selector": "div.mx-auto > div.mt-8 > div.lg:col-span-8 > p.mt-4",
+        "boundingRect": {
+          "top": 269,
+          "bottom": 437,
+          "left": 20,
+          "right": 392,
+          "width": 372,
+          "height": 168
+        },
+        "snippet": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+        "nodeLabel": "An AI-powered interactive quantum computing learning platform designed to make …"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 843
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/three-BXRN6v6X.js",
+        "total": 130751,
+        "wasted": 57693
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 45051
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "/assets/QubiqInteractiveLab-DGcFUvF8.js",
+        "duration": 148,
+        "start": 3811
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "duration": 136,
+        "start": 3675
+      },
+      {
+        "url": "Unattributable",
+        "duration": 99,
+        "start": 603
+      },
+      {
+        "url": "/worlds/qubiq",
+        "duration": 69,
+        "start": 702
+      },
+      {
+        "url": "/assets/QubiqInteractiveLab-DGcFUvF8.js",
+        "duration": 51,
+        "start": 3986
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/assets/three-BXRN6v6X.js",
+        "type": "Script",
+        "transfer": 131106,
+        "size": 531577,
+        "start": 280,
+        "end": 299,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 46,
+        "end": 59,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 603,
+        "end": 812,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 269,
+        "end": 371,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 603,
+        "end": 652,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 268,
+        "end": 371,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 268,
+        "end": 371,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 47,
+        "end": 55,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 49,
+        "end": 55,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSvfedN62Zw.woff2",
+        "type": "Font",
+        "transfer": 9335,
+        "size": 9308,
+        "start": 603,
+        "end": 656,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwgknk-6nFg.woff2",
+        "type": "Font",
+        "transfer": 6827,
+        "size": 6800,
+        "start": 603,
+        "end": 663,
+        "status": 200
+      },
+      {
+        "url": "/assets/QubiqInteractiveLab-DGcFUvF8.js",
+        "type": "Script",
+        "transfer": 6821,
+        "size": 21810,
+        "start": 280,
+        "end": 285,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 177320,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Other",
+        "ms": 2841
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 983
+      },
+      {
+        "group": "Style & Layout",
+        "ms": 382
+      },
+      {
+        "group": "Rendering",
+        "ms": 140
+      },
+      {
+        "group": "Garbage Collection",
+        "ms": 17
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 8
+      }
+    ]
+  },
+  "mobile-worlds-sfu-msa-platform.json": {
+    "scores": {
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 1982,
+      "lcpMs": 2906,
+      "cls": 0,
+      "tbtMs": 0,
+      "siMs": 1982
+    },
+    "lcpElement": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 4.155
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 553.869
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,1,DIV,0,DIV,2,P",
+        "selector": "div.mx-auto > div.mt-8 > div.lg:col-span-8 > p.mt-4",
+        "boundingRect": {
+          "top": 313,
+          "bottom": 453,
+          "left": 20,
+          "right": 392,
+          "width": 372,
+          "height": 140
+        },
+        "snippet": "<p class=\"mt-4 font-bodoni text-xl italic text-[#DCE4F2] sm:text-2xl\">",
+        "nodeLabel": "An integrated organizational platform with 11 interconnected applications suppo…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 844
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44278
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "/worlds/sfu-msa-platform",
+        "duration": 82,
+        "start": 761
+      },
+      {
+        "url": "Unattributable",
+        "duration": 79,
+        "start": 604
+      },
+      {
+        "url": "/worlds/sfu-msa-platform",
+        "duration": 77,
+        "start": 684
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/admin_dashboard_sfumsa.png",
+        "type": "Image",
+        "transfer": 181852,
+        "size": 181583,
+        "start": 552,
+        "end": 559,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/connect_interface_sfumsa.png",
+        "type": "Image",
+        "transfer": 181768,
+        "size": 181499,
+        "start": 552,
+        "end": 559,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/ems_interface_sfumsa.png",
+        "type": "Image",
+        "transfer": 113254,
+        "size": 112985,
+        "start": 552,
+        "end": 559,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 40,
+        "end": 56,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 554,
+        "end": 591,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 243,
+        "end": 310,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 553,
+        "end": 587,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 243,
+        "end": 314,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 242,
+        "end": 271,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 43,
+        "end": 51,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-6u6mG5xA.css",
+        "type": "Stylesheet",
+        "transfer": 10762,
+        "size": 54800,
+        "start": 44,
+        "end": 52,
+        "status": 200
+      },
+      {
+        "url": "/assets/icons-DZOMnpDP.js",
+        "type": "Script",
+        "transfer": 6108,
+        "size": 14427,
+        "start": 43,
+        "end": 51,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 372
+      },
+      {
+        "group": "Other",
+        "ms": 305
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 150
+      },
+      {
+        "group": "Rendering",
+        "ms": 32
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 10
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 4
+      }
+    ]
+  },
+  "mobile-worlds-track2give.json": {
+    "scores": {
+      "perf": 82,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcpMs": 1985,
+      "lcpMs": 4664,
+      "cls": 0,
+      "tbtMs": 0,
+      "siMs": 1985
+    },
+    "lcpElement": "<img alt=\"Fresh market produce arranged in baskets, illustrating surplus food tracki…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_track2give_conceptual.webp\">",
+    "lcpPhases": [
+      {
+        "type": "table",
+        "headings": [
+          {
+            "key": "label",
+            "valueType": "text",
+            "label": "Subpart"
+          },
+          {
+            "key": "duration",
+            "valueType": "ms",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "subpart": "timeToFirstByte",
+            "label": "Time to first byte",
+            "duration": 3.897
+          },
+          {
+            "subpart": "resourceLoadDelay",
+            "label": "Resource load delay",
+            "duration": 231.518
+          },
+          {
+            "subpart": "resourceLoadDuration",
+            "label": "Resource load duration",
+            "duration": 3.951
+          },
+          {
+            "subpart": "elementRenderDelay",
+            "label": "Element render delay",
+            "duration": 302.7
+          }
+        ]
+      },
+      {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,MAIN,0,DIV,0,DIV,0,SECTION,0,DIV,2,DIV,0,DIV,0,FIGURE,0,DIV,0,PICTURE,1,IMG",
+        "selector": "figure.w-full > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 536,
+          "bottom": 733,
+          "left": 31,
+          "right": 381,
+          "width": 350,
+          "height": 197
+        },
+        "snippet": "<img alt=\"Fresh market produce arranged in baskets, illustrating surplus food tracki…\" loading=\"eager\" decoding=\"async\" fetchpriority=\"high\" referrerpolicy=\"no-referrer\" class=\"h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.16,1,…\" src=\"http://127.0.0.1:4173/src/assets/images/plate_track2give_conceptual.webp\">",
+        "nodeLabel": "Fresh market produce arranged in baskets, illustrating surplus food tracking an…"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+        "totalBytes": 2830,
+        "wastedMs": 836
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6u6mG5xA.css",
+        "totalBytes": 10762,
+        "wastedMs": 454
+      }
+    ],
+    "unusedJs": [
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "total": 90432,
+        "wasted": 44669
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "/worlds/track2give",
+        "duration": 77,
+        "start": 714
+      },
+      {
+        "url": "/worlds/track2give",
+        "duration": 62,
+        "start": 652
+      }
+    ],
+    "topNet": [
+      {
+        "url": "/src/assets/images/plate_track2give_conceptual.webp",
+        "type": "Image",
+        "transfer": 305204,
+        "size": 304934,
+        "start": 235,
+        "end": 239,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/scan_page_track2give.png",
+        "type": "Image",
+        "transfer": 123358,
+        "size": 123089,
+        "start": 536,
+        "end": 546,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/dashboard_page_track2give.png",
+        "type": "Image",
+        "transfer": 100193,
+        "size": 99926,
+        "start": 537,
+        "end": 551,
+        "status": 200
+      },
+      {
+        "url": "/assets/index-wO7qtejd.js",
+        "type": "Script",
+        "transfer": 90819,
+        "size": 303467,
+        "start": 32,
+        "end": 48,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/ai_chef_page_track2give.png",
+        "type": "Image",
+        "transfer": 72199,
+        "size": 71932,
+        "start": 537,
+        "end": 551,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKjWXFBP.woff2",
+        "type": "Font",
+        "transfer": 46280,
+        "size": 46248,
+        "start": 537,
+        "end": 580,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+        "type": "Font",
+        "transfer": 31369,
+        "size": 31340,
+        "start": 221,
+        "end": 285,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/bodonimoda/v28/aFTB7PxzY382XsXX63LUYJSPUqb0qojSAq1rZLktbNxSXgOXEFZ8.woff2",
+        "type": "Font",
+        "transfer": 29637,
+        "size": 29608,
+        "start": 537,
+        "end": 576,
+        "status": 200
+      },
+      {
+        "url": "/src/assets/images/landing_page_track2give.jpg",
+        "type": "Image",
+        "transfer": 29060,
+        "size": 28792,
+        "start": 536,
+        "end": 542,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFaWw9MM.woff2",
+        "type": "Font",
+        "transfer": 26577,
+        "size": 26548,
+        "start": 221,
+        "end": 281,
+        "status": 200
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+        "type": "Font",
+        "transfer": 24465,
+        "size": 24436,
+        "start": 221,
+        "end": 251,
+        "status": 200
+      },
+      {
+        "url": "/assets/portfolioData-D4wI0SAq.js",
+        "type": "Script",
+        "transfer": 12628,
+        "size": 41767,
+        "start": 35,
+        "end": 42,
+        "status": 200
+      }
+    ],
+    "clsElements": [],
+    "thirdParty": [
+      {
+        "entity": "Google Fonts",
+        "transfer": 161158,
+        "blocking": 0
+      }
+    ],
+    "mainthreadTop": [
+      {
+        "group": "Style & Layout",
+        "ms": 343
+      },
+      {
+        "group": "Other",
+        "ms": 277
+      },
+      {
+        "group": "Script Evaluation",
+        "ms": 135
+      },
+      {
+        "group": "Rendering",
+        "ms": 31
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "ms": 9
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "ms": 5
+      }
+    ]
+  }
+}

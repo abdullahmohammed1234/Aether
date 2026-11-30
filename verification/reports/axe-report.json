@@ -1,0 +1,414 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "capturedAt": "2026-11-30T17:16:07.568Z",
+  "results": [
+    {
+      "route": "/",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 40
+        }
+      ],
+      "passes": 30,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds",
+      "url": "http://127.0.0.1:4173/worlds",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 17
+        }
+      ],
+      "passes": 33,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds/sfu-msa-platform",
+      "url": "http://127.0.0.1:4173/worlds/sfu-msa-platform",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 17
+        }
+      ],
+      "passes": 31,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds/qubiq",
+      "url": "http://127.0.0.1:4173/worlds/qubiq",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 1
+        }
+      ],
+      "passes": 29,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds/cyber-seb-shop",
+      "url": "http://127.0.0.1:4173/worlds/cyber-seb-shop",
+      "violations": [],
+      "incomplete": [],
+      "passes": 27,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds/track2give",
+      "url": "http://127.0.0.1:4173/worlds/track2give",
+      "violations": [],
+      "incomplete": [],
+      "passes": 27,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/worlds/eventforge",
+      "url": "http://127.0.0.1:4173/worlds/eventforge",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 5
+        }
+      ],
+      "passes": 29,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/technologies",
+      "url": "http://127.0.0.1:4173/technologies",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 36
+        }
+      ],
+      "passes": 25,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/career",
+      "url": "http://127.0.0.1:4173/career",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 13
+        }
+      ],
+      "passes": 24,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/command-center",
+      "url": "http://127.0.0.1:4173/command-center",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 1
+        }
+      ],
+      "passes": 25,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/resume",
+      "url": "http://127.0.0.1:4173/resume",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 2
+        }
+      ],
+      "passes": 24,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/contact",
+      "url": "http://127.0.0.1:4173/contact",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": 19
+        }
+      ],
+      "passes": 23,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/nonexistent-fallback-check",
+      "url": "http://127.0.0.1:4173/nonexistent-fallback-check",
+      "violations": [],
+      "incomplete": [],
+      "passes": 21,
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:desktop-1440:Show SFU MSA Digital Platform",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:desktop-1440:Show Track2Give",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:desktop-1440:Show Qubiq",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:desktop-1440:Show Cyber-Seb Shop",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:desktop-1440:Show EventForge",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#command-palette-open",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:mobile-390:Show SFU MSA Digital Platform",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:mobile-390:Show Track2Give",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:mobile-390:Show Qubiq",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:mobile-390:Show Cyber-Seb Shop",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    },
+    {
+      "route": "/#live-projects:mobile-390:Show EventForge",
+      "url": "http://127.0.0.1:4173/",
+      "violations": [],
+      "counts": {
+        "critical": 0,
+        "serious": 0,
+        "moderate": 0,
+        "minor": 0,
+        "total": 0
+      }
+    }
+  ],
+  "totals": {
+    "routes": 24,
+    "violationInstances": 0,
+    "critical": 0,
+    "serious": 0
+  }
+}

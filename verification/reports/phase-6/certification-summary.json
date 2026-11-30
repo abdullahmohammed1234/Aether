@@ -1,0 +1,70 @@
+{
+  "certifiedAt": "2026-11-30T14:39:39.264Z",
+  "buildFootprint": {
+    "beforeDistBytes": 11636391,
+    "afterDistBytes": 7314211,
+    "beforeImageFiles": 45,
+    "beforeImageBytes": 9453755,
+    "afterImageFiles": 39,
+    "afterImageBytes": 5127531
+  },
+  "npmAudit": {
+    "prodVulnerabilities": 0,
+    "totalVulnerabilities": 0,
+    "playwrightVersion": "1.55.1"
+  },
+  "githubResilience": {
+    "scenarios": 11,
+    "passed": true
+  },
+  "regression": {
+    "routes": 12,
+    "failures": 0
+  },
+  "linksAndSeo": {
+    "routes": 12,
+    "staticFiles": 9,
+    "pdfSha256Verified": true,
+    "failures": 0
+  },
+  "axe": {
+    "audits": 24,
+    "maxViolations": 0
+  },
+  "crossBrowser": [
+    {
+      "browser": "chromium-chrome",
+      "available": true,
+      "version": "158.0.8127.38",
+      "failures": 0,
+      "cspViolations": 0
+    },
+    {
+      "browser": "chromium-msedge",
+      "available": true,
+      "version": "158.0.4370.45",
+      "failures": 0,
+      "cspViolations": 0
+    },
+    {
+      "browser": "firefox",
+      "available": false,
+      "version": null,
+      "failures": null,
+      "cspViolations": null
+    },
+    {
+      "browser": "webkit",
+      "available": false,
+      "version": null,
+      "failures": null,
+      "cspViolations": null
+    }
+  ],
+  "lighthouseBudgets": {
+    "mode": "live-run",
+    "entries": 8,
+    "failures": 0,
+    "allPassed": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "testedAt": "2026-11-30T17:13:48.849Z",
+  "totalScenarios": 11,
+  "results": [
+    {
+      "scenario": "1. Successful GitHub responses (200)",
+      "passed": true,
+      "calls": 3,
+      "dataSource": "live"
+    },
+    {
+      "scenario": "2. HTTP 403 rate-limit & cooldown persistence",
+      "passed": true,
+      "callsBeforeAndAfterReload": 3
+    },
+    {
+      "scenario": "3. HTTP 403 non-rate-limit classified as FORBIDDEN",
+      "passed": true,
+      "errorCode": "FORBIDDEN"
+    },
+    {
+      "scenario": "4. HTTP 404 handled cleanly",
+      "passed": true,
+      "errorCode": "NOT_FOUND"
+    },
+    {
+      "scenario": "5. Network timeout classified as TIMEOUT",
+      "passed": true,
+      "errorCode": "TIMEOUT"
+    },
+    {
+      "scenario": "6. Offline mode avoids fetch & serves fallback",
+      "passed": true,
+      "calls": 0,
+      "errorCode": "NETWORK_ERROR"
+    },
+    {
+      "scenario": "7. Partial endpoint failure preserves healthy endpoints",
+      "passed": true,
+      "dataSource": "partial"
+    },
+    {
+      "scenario": "8. Repeated navigation uses cache (0 extra requests)",
+      "passed": true,
+      "totalCallsAcross3Loads": 3
+    },
+    {
+      "scenario": "9. Concurrent component mounting deduplicates requests",
+      "passed": true,
+      "concurrentMounts": 5,
+      "httpCalls": 3
+    },
+    {
+      "scenario": "10. Tiered cache expiration & 304 ETag revalidation",
+      "passed": true,
+      "revalidatedHeaders": [
+        "W/\"e1\""
+      ]
+    },
+    {
+      "scenario": "11. Stale cache preserved when live fetch is rate-limited",
+      "passed": true,
+      "profileSource": "stale-cache"
+    }
+  ]
+}

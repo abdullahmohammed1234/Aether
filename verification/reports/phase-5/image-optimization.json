@@ -1,0 +1,100 @@
+[
+  {
+    "asset": "plate_track2give_conceptual.jpg",
+    "sourceBytes": 619943,
+    "beforeFullOrWebpBytes": 216018,
+    "fullWebpBytes": 216018,
+    "mobile720Bytes": 63556
+  },
+  {
+    "asset": "plate_cyberseb_conceptual.jpg",
+    "sourceBytes": 326204,
+    "beforeFullOrWebpBytes": 110474,
+    "fullWebpBytes": 110474,
+    "mobile720Bytes": 31030
+  },
+  {
+    "asset": "plate_sfu_msa_conceptual.jpg",
+    "sourceBytes": 390527,
+    "beforeFullOrWebpBytes": 112250,
+    "fullWebpBytes": 112250,
+    "mobile720Bytes": 31364
+  },
+  {
+    "asset": "plate_eventforge_conceptual.jpg",
+    "sourceBytes": 309768,
+    "beforeFullOrWebpBytes": 102050,
+    "fullWebpBytes": 102050,
+    "mobile720Bytes": 32580
+  },
+  {
+    "asset": "plate_qubiq_conceptual.jpg",
+    "sourceBytes": 155490,
+    "beforeFullOrWebpBytes": 22670,
+    "fullWebpBytes": 22670,
+    "mobile720Bytes": 7494
+  },
+  {
+    "asset": "hybrid_closing_horizon_1795907837146.jpg",
+    "sourceBytes": 631342,
+    "beforeFullOrWebpBytes": 45574,
+    "fullWebpBytes": 45574,
+    "mobile720Bytes": 6464
+  },
+  {
+    "asset": "admin_dashboard_sfumsa.png",
+    "sourceBytes": 181583,
+    "beforeFullOrWebpBytes": 51598,
+    "fullWebpBytes": 51598,
+    "mobile720Bytes": 15178
+  },
+  {
+    "asset": "connect_interface_sfumsa.png",
+    "sourceBytes": 181499,
+    "beforeFullOrWebpBytes": 36612,
+    "fullWebpBytes": 36612,
+    "mobile720Bytes": 13360
+  },
+  {
+    "asset": "ems_interface_sfumsa.png",
+    "sourceBytes": 112985,
+    "beforeFullOrWebpBytes": 38062,
+    "fullWebpBytes": 38062,
+    "mobile720Bytes": 11386
+  },
+  {
+    "asset": "socreboard_interface_cyber-seb_shop.png",
+    "sourceBytes": 128303,
+    "beforeFullOrWebpBytes": 38194,
+    "fullWebpBytes": 38194,
+    "mobile720Bytes": 12348
+  },
+  {
+    "asset": "landing_page_track2give.jpg",
+    "sourceBytes": 28792,
+    "beforeFullOrWebpBytes": 28792,
+    "fullWebpBytes": 12140,
+    "mobile720Bytes": null
+  },
+  {
+    "asset": "scan_page_track2give.png",
+    "sourceBytes": 123089,
+    "beforeFullOrWebpBytes": 123089,
+    "fullWebpBytes": 24982,
+    "mobile720Bytes": null
+  },
+  {
+    "asset": "dashboard_page_track2give.png",
+    "sourceBytes": 99926,
+    "beforeFullOrWebpBytes": 99926,
+    "fullWebpBytes": 18998,
+    "mobile720Bytes": null
+  },
+  {
+    "asset": "ai_chef_page_track2give.png",
+    "sourceBytes": 71932,
+    "beforeFullOrWebpBytes": 71932,
+    "fullWebpBytes": 12026,
+    "mobile720Bytes": null
+  }
+]

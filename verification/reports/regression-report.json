@@ -1,0 +1,354 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "capturedAt": "2026-11-30T17:14:11.273Z",
+  "routes": [
+    {
+      "route": "/",
+      "title": "AETHER — Abdalla Elboraei | Engineering Portfolio",
+      "description": "Personal software engineering portfolio of Abdalla Elboraei, Software Systems student at Simon Fraser University and full-stack developer.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/",
+      "ogTitle": "AETHER — Abdalla Elboraei | Engineering Portfolio",
+      "ogUrl": "http://127.0.0.1:4173/",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "ABDALLA ELBORAEI",
+      "imgCount": 6,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds",
+      "title": "Worlds — AETHER",
+      "description": "Selected software engineering projects, full-stack platforms, AI & quantum applications, cybersecurity work, and hackathon builds by Abdalla Elboraei.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds",
+      "ogTitle": "Worlds — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "WORLDS of engineering",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds/sfu-msa-platform",
+      "title": "SFU MSA Digital Platform — AETHER",
+      "description": "Case study of the SFU MSA Digital Platform: 11 integrated applications, Laravel Sanctum RBAC, event ticketing, QR check-in, and payments supporting 300+ active MSA users.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds/sfu-msa-platform",
+      "ogTitle": "SFU MSA Digital Platform — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds/sfu-msa-platform",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "SFU MSA Digital Platform",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds/qubiq",
+      "title": "Qubiq — AETHER",
+      "description": "Case study of Qubiq (IAT 111, Spring 2026): AI-powered quantum computing learning platform featuring a 3D Bloch sphere, RAG AI tutor, circuit builder, and Qiskit simulation.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds/qubiq",
+      "ogTitle": "Qubiq — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds/qubiq",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "Qubiq",
+      "imgCount": 0,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds/cyber-seb-shop",
+      "title": "Cyber-Seb Shop — AETHER",
+      "description": "Case study of Cyber-Seb Shop and Patch the System: custom web security challenge authoring (Admin Section, View Basket, SSRF) and hands-on participant mentoring.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds/cyber-seb-shop",
+      "ogTitle": "Cyber-Seb Shop — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds/cyber-seb-shop",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "Cyber-Seb Shop",
+      "imgCount": 3,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds/track2give",
+      "title": "Track2Give — AETHER",
+      "description": "Case study of Track2Give: StormHacks 2025 triple 1st-place food-waste tracking and donation platform built with Node.js, MongoDB, Flutter, Cloudinary, and Gemini AI.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds/track2give",
+      "ogTitle": "Track2Give — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds/track2give",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "Track2Give",
+      "imgCount": 6,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/worlds/eventforge",
+      "title": "EventForge — AETHER",
+      "description": "Case study of EventForge (StormForge 2026, Jan–Apr 2026): backend development, application integration, debugging, and testing for discovering overlooked local events.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/worlds/eventforge",
+      "ogTitle": "EventForge — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/worlds/eventforge",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "EventForge",
+      "imgCount": 1,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/technologies",
+      "title": "Technologies — AETHER",
+      "description": "Programming languages, backend and frontend frameworks, databases, cloud tooling, software engineering practices, and leadership capabilities of Abdalla Elboraei.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/technologies",
+      "ogTitle": "Technologies — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/technologies",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "TECHNOLOGIES & skills",
+      "imgCount": 0,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/career",
+      "title": "Career — AETHER",
+      "description": "Education at Simon Fraser University, professional experience, SFU MSA and SSSS leadership, volunteering, hackathons, awards, certifications, and coursework.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/career",
+      "ogTitle": "Career — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/career",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "CAREER chronicle",
+      "imgCount": 0,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/command-center",
+      "title": "Command Center — AETHER",
+      "description": "Engineering operations surface: availability, public GitHub activity, release notes, timeline entry points, capabilities, and flagship project navigation.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/command-center",
+      "ogTitle": "Command Center — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/command-center",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "COMMAND center",
+      "imgCount": 0,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/resume",
+      "title": "Resume Center — AETHER",
+      "description": "Read Abdalla Elboraei’s complete General Resume natively online or view and download the targeted November 2026 Co-op Resume PDF.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/resume",
+      "ogTitle": "Resume Center — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/resume",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "RESUME center",
+      "imgCount": 0,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "route": "/contact",
+      "title": "Contact — AETHER",
+      "description": "Direct contact information and email composer for Abdalla Elboraei in Surrey, British Columbia, Canada.",
+      "robots": "index, follow",
+      "canonical": "http://127.0.0.1:4173/contact",
+      "ogTitle": "Contact — AETHER",
+      "ogUrl": "http://127.0.0.1:4173/contact",
+      "ogImage": "http://127.0.0.1:4173/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
+      "h1": "LET’S BUILD something real.",
+      "imgCount": 1,
+      "brokenImgs": [],
+      "hasLdJson": true,
+      "overflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedLocalRequests": []
+    }
+  ],
+  "fallback404": {
+    "h1": "SURFACE unavailable",
+    "title": "Page Not Found — AETHER",
+    "robots": "noindex, nofollow"
+  },
+  "legacyHashRedirects": [
+    {
+      "from": "/#/worlds",
+      "toPath": "/worlds",
+      "hash": ""
+    },
+    {
+      "from": "/#/contact",
+      "toPath": "/contact",
+      "hash": ""
+    }
+  ],
+  "staticAssets": {
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain",
+      "ok": true
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "text/xml",
+      "ok": true
+    },
+    "/og-image.jpg": {
+      "status": 200,
+      "contentType": "image/jpeg",
+      "ok": true
+    },
+    "/favicon.svg": {
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "ok": true
+    },
+    "/resumes/Abdalla-Elboraei-Coop-Resume-Nov-2026.pdf": {
+      "status": 200,
+      "contentType": "application/pdf",
+      "ok": true
+    }
+  },
+  "showcase": {
+    "initialActive": "sfu-msa",
+    "afterPrevWrapActive": "eventforge",
+    "afterNextWrapActive": "sfu-msa",
+    "atTrack2GiveActive": "track2give",
+    "atQubiqActive": "qubiq",
+    "atCyberActive": "cyber-seb",
+    "atEventForgeActive": "eventforge",
+    "inactiveAllInert": true,
+    "navigatedPath": "/worlds/eventforge"
+  },
+  "constellation": {
+    "totalCount": 36,
+    "hasPnpm": false,
+    "academicCount": 8,
+    "devEnvCount": 2,
+    "dockerHasCmpt201": true
+  },
+  "commandPalette": {
+    "dialogVisible": true,
+    "paletteNavigated": "/worlds/qubiq"
+  },
+  "keyboardAndZoom": {
+    "overflowAt200Text": false
+  },
+  "failures": [],
+  "narrowMobile": [
+    {
+      "route": "/",
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": false
+    },
+    {
+      "route": "/worlds",
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": false
+    },
+    {
+      "route": "/technologies",
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": false
+    },
+    {
+      "route": "/command-center",
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": false
+    }
+  ],
+  "github403Resilience": {
+    "callsAfterHome": 3,
+    "callsAfterCommandCenter": 3,
+    "callsAfterReload": 3,
+    "homeShowsFallback": true,
+    "ccShowsFallback": true,
+    "requestedUrls": [
+      "https://api.github.com/users/abdullahmohammed1234",
+      "https://api.github.com/users/abdullahmohammed1234/repos?sort=pushed&per_page=30&type=owner",
+      "https://api.github.com/users/abdullahmohammed1234/events/public?per_page=8"
+    ]
+  }
+}

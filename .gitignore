@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+dist-*/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+verification/screenshots/
+verification/reports/lighthouse*/
+verification/reports/phase-*/lighthouse*/

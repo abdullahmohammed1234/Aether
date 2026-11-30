@@ -1,0 +1,172 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "checkedAt": "2026-11-30T17:14:58.085Z",
+  "staticFiles": [
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 188
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "contentType": "text/xml",
+      "bytes": 1231
+    },
+    {
+      "path": "/_headers",
+      "status": 200,
+      "contentType": "",
+      "bytes": 1241
+    },
+    {
+      "path": "/_redirects",
+      "status": 200,
+      "contentType": "",
+      "bytes": 192
+    },
+    {
+      "path": "/404.html",
+      "status": 200,
+      "contentType": "text/html;charset=utf-8",
+      "bytes": 253
+    },
+    {
+      "path": "/404-redirect.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 260
+    },
+    {
+      "path": "/favicon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 291
+    },
+    {
+      "path": "/og-image.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 699740
+    },
+    {
+      "path": "/resumes/Abdalla-Elboraei-Coop-Resume-Nov-2026.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 140445,
+      "sha256": "7B07E137972CBC72D4E0346AF4DD3C62DD44D67EDAC6EE0209DF7C2FCE635371"
+    }
+  ],
+  "pdfSha256Verified": true,
+  "sitemapCoverage": {
+    "count": 12,
+    "missingFromSitemap": []
+  },
+  "robotsTxtOk": true,
+  "routes": [
+    {
+      "route": "/",
+      "title": "AETHER — Abdalla Elboraei | Engineering Portfolio",
+      "canonical": "http://127.0.0.1:4173/",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds",
+      "title": "Worlds — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds/sfu-msa-platform",
+      "title": "SFU MSA Digital Platform — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds/sfu-msa-platform",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds/track2give",
+      "title": "Track2Give — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds/track2give",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds/qubiq",
+      "title": "Qubiq — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds/qubiq",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds/cyber-seb-shop",
+      "title": "Cyber-Seb Shop — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds/cyber-seb-shop",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/worlds/eventforge",
+      "title": "EventForge — AETHER",
+      "canonical": "http://127.0.0.1:4173/worlds/eventforge",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/technologies",
+      "title": "Technologies — AETHER",
+      "canonical": "http://127.0.0.1:4173/technologies",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/career",
+      "title": "Career — AETHER",
+      "canonical": "http://127.0.0.1:4173/career",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/command-center",
+      "title": "Command Center — AETHER",
+      "canonical": "http://127.0.0.1:4173/command-center",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    },
+    {
+      "route": "/resume",
+      "title": "Resume Center — AETHER",
+      "canonical": "http://127.0.0.1:4173/resume",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 2
+    },
+    {
+      "route": "/contact",
+      "title": "Contact — AETHER",
+      "canonical": "http://127.0.0.1:4173/contact",
+      "robots": "index, follow",
+      "ldJsonValid": true,
+      "internalAnchorCount": 0
+    }
+  ],
+  "internalLinksChecked": 1,
+  "brokenInternalLinks": [],
+  "notFoundCheck": {
+    "h1": "SURFACE unavailable",
+    "robots": "noindex, nofollow"
+  },
+  "failures": []
+}

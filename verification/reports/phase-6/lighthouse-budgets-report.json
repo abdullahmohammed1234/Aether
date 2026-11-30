@@ -1,0 +1,127 @@
+{
+  "evaluatedAt": "2026-11-30T17:17:21.355Z",
+  "mode": "live-run",
+  "budgets": {
+    "mobile": {
+      "minPerf": 88,
+      "minA11y": 100,
+      "minSeo": 100,
+      "maxCls": 0.1,
+      "maxTbtMs": 150
+    },
+    "desktop": {
+      "minPerf": 98,
+      "minA11y": 100,
+      "minSeo": 100,
+      "maxCls": 0.1,
+      "maxTbtMs": 150
+    }
+  },
+  "results": [
+    {
+      "mode": "mobile",
+      "route": "/",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 1861,
+      "lcpMs": 2290,
+      "cls": 0.002,
+      "tbtMs": 89,
+      "passed": true
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/qubiq",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 1821,
+      "lcpMs": 3038,
+      "cls": 0.0012,
+      "tbtMs": 0,
+      "passed": true
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/track2give",
+      "perf": 90,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 1828,
+      "lcpMs": 3540,
+      "cls": 0.001,
+      "tbtMs": 0,
+      "passed": true
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/sfu-msa-platform",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 1821,
+      "lcpMs": 3113,
+      "cls": 0.0187,
+      "tbtMs": 0,
+      "passed": true
+    },
+    {
+      "mode": "desktop",
+      "route": "/",
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 487,
+      "lcpMs": 863,
+      "cls": 0.0002,
+      "tbtMs": 0,
+      "passed": true
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/qubiq",
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 455,
+      "lcpMs": 483,
+      "cls": 0.0032,
+      "tbtMs": 11,
+      "passed": true
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/track2give",
+      "perf": 99,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 456,
+      "lcpMs": 956,
+      "cls": 0.0004,
+      "tbtMs": 0,
+      "passed": true
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/sfu-msa-platform",
+      "perf": 100,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcpMs": 418,
+      "lcpMs": 606,
+      "cls": 0.0019,
+      "tbtMs": 0,
+      "passed": true
+    }
+  ],
+  "failures": []
+}

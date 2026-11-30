@@ -1,0 +1,271 @@
+{
+  "testedAt": "2026-11-30T05:18:24.323Z",
+  "results": [
+    {
+      "browser": "chromium-chrome",
+      "available": true,
+      "version": "158.0.8127.38",
+      "routes": [
+        {
+          "route": "/",
+          "h1": "ABDALLA ELBORAEI",
+          "overflowMobile": false,
+          "imgCount": 6,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds",
+          "h1": "WORLDS of engineering",
+          "overflowMobile": false,
+          "imgCount": 11,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/sfu-msa-platform",
+          "h1": "SFU MSA Digital Platform",
+          "overflowMobile": false,
+          "imgCount": 4,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/track2give",
+          "h1": "Track2Give",
+          "overflowMobile": false,
+          "imgCount": 6,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/qubiq",
+          "h1": "Qubiq",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/cyber-seb-shop",
+          "h1": "Cyber-Seb Shop",
+          "overflowMobile": false,
+          "imgCount": 3,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/eventforge",
+          "h1": "EventForge",
+          "overflowMobile": false,
+          "imgCount": 1,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/technologies",
+          "h1": "TECHNOLOGIES & skills",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/career",
+          "h1": "CAREER chronicle",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/command-center",
+          "h1": "COMMAND center",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/resume",
+          "h1": "RESUME center",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/contact",
+          "h1": "LET’S BUILD something real.",
+          "overflowMobile": false,
+          "imgCount": 1,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        }
+      ],
+      "showcase5Projects": [
+        "sfu-msa",
+        "track2give",
+        "qubiq",
+        "cyber-seb",
+        "eventforge"
+      ],
+      "qubiqInteractiveWebgl": {
+        "canvasMounted": true,
+        "thetaUpdatedTo180": true,
+        "circuitVisible": true
+      },
+      "failures": []
+    },
+    {
+      "browser": "chromium-msedge",
+      "available": true,
+      "version": "158.0.4370.45",
+      "routes": [
+        {
+          "route": "/",
+          "h1": "ABDALLA ELBORAEI",
+          "overflowMobile": false,
+          "imgCount": 6,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds",
+          "h1": "WORLDS of engineering",
+          "overflowMobile": false,
+          "imgCount": 11,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/sfu-msa-platform",
+          "h1": "SFU MSA Digital Platform",
+          "overflowMobile": false,
+          "imgCount": 4,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/track2give",
+          "h1": "Track2Give",
+          "overflowMobile": false,
+          "imgCount": 6,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/qubiq",
+          "h1": "Qubiq",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/cyber-seb-shop",
+          "h1": "Cyber-Seb Shop",
+          "overflowMobile": false,
+          "imgCount": 3,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/worlds/eventforge",
+          "h1": "EventForge",
+          "overflowMobile": false,
+          "imgCount": 1,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/technologies",
+          "h1": "TECHNOLOGIES & skills",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/career",
+          "h1": "CAREER chronicle",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/command-center",
+          "h1": "COMMAND center",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/resume",
+          "h1": "RESUME center",
+          "overflowMobile": false,
+          "imgCount": 0,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        },
+        {
+          "route": "/contact",
+          "h1": "LET’S BUILD something real.",
+          "overflowMobile": false,
+          "imgCount": 1,
+          "brokenImgs": [],
+          "pageErrors": [],
+          "failedLocal": []
+        }
+      ],
+      "showcase5Projects": [
+        "sfu-msa",
+        "track2give",
+        "qubiq",
+        "cyber-seb",
+        "eventforge"
+      ],
+      "qubiqInteractiveWebgl": {
+        "canvasMounted": true,
+        "thetaUpdatedTo180": true,
+        "circuitVisible": true
+      },
+      "failures": []
+    },
+    {
+      "browser": "firefox",
+      "available": false,
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\abdul\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝"
+    },
+    {
+      "browser": "webkit",
+      "available": false,
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\abdul\\AppData\\Local\\ms-playwright\\webkit-2104\\Playwright.exe\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝"
+    }
+  ]
+}

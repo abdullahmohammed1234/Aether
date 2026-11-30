@@ -1,0 +1,3 @@
+# SPA fallback for clean History API routes on Netlify-compatible hosts.
+# Static assets under /resumes, /assets, /src/assets, /favicon.svg, /robots.txt resolve first.
+/*    /index.html   200

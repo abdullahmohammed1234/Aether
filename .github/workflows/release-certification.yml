@@ -1,0 +1,65 @@
+name: AETHER Release Certification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: TypeScript, Build, Security, Cross-Browser & Budgets
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit runtime dependencies
+        run: npm audit --omit=dev
+
+      - name: TypeScript type check
+        run: npm run lint
+
+      - name: Production build
+        run: npm run build
+
+      - name: GitHub resilience unit suite
+        run: npm run verify:github
+
+      - name: Install Playwright browsers (Chromium, Firefox, WebKit)
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Start production preview server and run certification suites
+        run: |
+          npx vite preview --host 127.0.0.1 --port 4173 --strictPort &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 0.5
+          done
+          npm run verify:regression -- http://127.0.0.1:4173
+          npm run verify:links -- http://127.0.0.1:4173
+          npm run verify:axe -- http://127.0.0.1:4173
+          npm run verify:browsers -- http://127.0.0.1:4173
+          npm run verify:budgets -- --live http://127.0.0.1:4173
+
+      - name: Upload verification artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-reports
+          path: verification/reports/
+          retention-days: 14

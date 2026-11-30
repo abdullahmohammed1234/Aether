@@ -1,0 +1,1047 @@
+{
+  "certifiedAt": "2026-11-30T05:32:51.196Z",
+  "lighthouse": [
+    {
+      "mode": "mobile",
+      "route": "/",
+      "baseline": {
+        "perf": 86,
+        "a11y": 100,
+        "bp": 96,
+        "seo": 100,
+        "fcpMs": 2444,
+        "lcpMs": 3698,
+        "cls": 0.0411,
+        "tbtMs": 35,
+        "siMs": 2444
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 2005,
+          "lcpMs": 2277,
+          "cls": 0.002,
+          "tbtMs": 21,
+          "siMs": 2005
+        },
+        {
+          "run": 2,
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1857,
+          "lcpMs": 2281,
+          "cls": 0.002,
+          "tbtMs": 26,
+          "siMs": 1857
+        },
+        {
+          "run": 3,
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1850,
+          "lcpMs": 2265,
+          "cls": 0.002,
+          "tbtMs": 14,
+          "siMs": 1850
+        }
+      ],
+      "median": {
+        "perf": 97,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1857,
+        "lcpMs": 2277,
+        "cls": 0.002,
+        "tbtMs": 21,
+        "siMs": 1857
+      }
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/qubiq",
+      "baseline": {
+        "perf": 81,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1983,
+        "lcpMs": 4275,
+        "cls": 0,
+        "tbtMs": 185,
+        "siMs": 2212
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1823,
+          "lcpMs": 3042,
+          "cls": 0.0012,
+          "tbtMs": 0,
+          "siMs": 1823
+        },
+        {
+          "run": 2,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1822,
+          "lcpMs": 3041,
+          "cls": 0.0012,
+          "tbtMs": 0,
+          "siMs": 1822
+        },
+        {
+          "run": 3,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1822,
+          "lcpMs": 3040,
+          "cls": 0.0012,
+          "tbtMs": 0,
+          "siMs": 1822
+        }
+      ],
+      "median": {
+        "perf": 93,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1822,
+        "lcpMs": 3041,
+        "cls": 0.0012,
+        "tbtMs": 0,
+        "siMs": 1822
+      }
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/track2give",
+      "baseline": {
+        "perf": 82,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1985,
+        "lcpMs": 4664,
+        "cls": 0,
+        "tbtMs": 0,
+        "siMs": 1985
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 90,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1826,
+          "lcpMs": 3467,
+          "cls": 0.001,
+          "tbtMs": 1,
+          "siMs": 1826
+        },
+        {
+          "run": 2,
+          "perf": 90,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1824,
+          "lcpMs": 3464,
+          "cls": 0.0001,
+          "tbtMs": 0,
+          "siMs": 1824
+        },
+        {
+          "run": 3,
+          "perf": 90,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1825,
+          "lcpMs": 3465,
+          "cls": 0.001,
+          "tbtMs": 0,
+          "siMs": 1825
+        }
+      ],
+      "median": {
+        "perf": 90,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1825,
+        "lcpMs": 3465,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "siMs": 1825
+      }
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/sfu-msa-platform",
+      "baseline": {
+        "perf": 93,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1982,
+        "lcpMs": 2906,
+        "cls": 0,
+        "tbtMs": 0,
+        "siMs": 1982
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1821,
+          "lcpMs": 3039,
+          "cls": 0.0187,
+          "tbtMs": 0,
+          "siMs": 1821
+        },
+        {
+          "run": 2,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1819,
+          "lcpMs": 3035,
+          "cls": 0.0187,
+          "tbtMs": 6,
+          "siMs": 1819
+        },
+        {
+          "run": 3,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1822,
+          "lcpMs": 3041,
+          "cls": 0.0187,
+          "tbtMs": 0,
+          "siMs": 1822
+        }
+      ],
+      "median": {
+        "perf": 93,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1821,
+        "lcpMs": 3039,
+        "cls": 0.0187,
+        "tbtMs": 0,
+        "siMs": 1821
+      }
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/cyber-seb-shop",
+      "baseline": {
+        "perf": 87,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1985,
+        "lcpMs": 3839,
+        "cls": 0,
+        "tbtMs": 0,
+        "siMs": 1985
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1822,
+          "lcpMs": 3165,
+          "cls": 0.0009,
+          "tbtMs": 0,
+          "siMs": 1822
+        },
+        {
+          "run": 2,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1824,
+          "lcpMs": 3165,
+          "cls": 0.0009,
+          "tbtMs": 0,
+          "siMs": 1824
+        },
+        {
+          "run": 3,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1824,
+          "lcpMs": 3165,
+          "cls": 0.0009,
+          "tbtMs": 0,
+          "siMs": 1824
+        }
+      ],
+      "median": {
+        "perf": 92,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1824,
+        "lcpMs": 3165,
+        "cls": 0.0009,
+        "tbtMs": 0,
+        "siMs": 1824
+      }
+    },
+    {
+      "mode": "mobile",
+      "route": "/worlds/eventforge",
+      "baseline": {
+        "perf": 88,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1983,
+        "lcpMs": 3613,
+        "cls": 0,
+        "tbtMs": 0,
+        "siMs": 1983
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1824,
+          "lcpMs": 3167,
+          "cls": 0.0001,
+          "tbtMs": 0,
+          "siMs": 1824
+        },
+        {
+          "run": 2,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1823,
+          "lcpMs": 3163,
+          "cls": 0.001,
+          "tbtMs": 0,
+          "siMs": 1823
+        },
+        {
+          "run": 3,
+          "perf": 92,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1826,
+          "lcpMs": 3166,
+          "cls": 0.001,
+          "tbtMs": 0,
+          "siMs": 1826
+        }
+      ],
+      "median": {
+        "perf": 92,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1824,
+        "lcpMs": 3166,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "siMs": 1824
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/",
+      "baseline": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 96,
+        "seo": 100,
+        "fcpMs": 781,
+        "lcpMs": 881,
+        "cls": 0.0003,
+        "tbtMs": 0,
+        "siMs": 781
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 485,
+          "lcpMs": 533,
+          "cls": 0.0019,
+          "tbtMs": 0,
+          "siMs": 485
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 461,
+          "lcpMs": 779,
+          "cls": 0.002,
+          "tbtMs": 0,
+          "siMs": 480
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 461,
+          "lcpMs": 733,
+          "cls": 0.002,
+          "tbtMs": 0,
+          "siMs": 461
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 461,
+        "lcpMs": 733,
+        "cls": 0.002,
+        "tbtMs": 0,
+        "siMs": 480
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/qubiq",
+      "baseline": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 507,
+        "lcpMs": 873,
+        "cls": 0.0171,
+        "tbtMs": 0,
+        "siMs": 579
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 415,
+          "lcpMs": 791,
+          "cls": 0.0005,
+          "tbtMs": 16,
+          "siMs": 452
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 454,
+          "lcpMs": 789,
+          "cls": 0.0005,
+          "tbtMs": 10,
+          "siMs": 468
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 456,
+          "lcpMs": 781,
+          "cls": 0.0005,
+          "tbtMs": 11,
+          "siMs": 474
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 454,
+        "lcpMs": 789,
+        "cls": 0.0005,
+        "tbtMs": 11,
+        "siMs": 468
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/track2give",
+      "baseline": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 500,
+        "lcpMs": 1015,
+        "cls": 0.0006,
+        "tbtMs": 0,
+        "siMs": 558
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 454,
+          "lcpMs": 1015,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 454
+        },
+        {
+          "run": 2,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 463,
+          "lcpMs": 982,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 473
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 457,
+          "lcpMs": 935,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 457
+        }
+      ],
+      "median": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 457,
+        "lcpMs": 982,
+        "cls": 0.0004,
+        "tbtMs": 0,
+        "siMs": 457
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/sfu-msa-platform",
+      "baseline": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 497,
+        "lcpMs": 797,
+        "cls": 0.0006,
+        "tbtMs": 0,
+        "siMs": 519
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 454,
+          "lcpMs": 763,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 454
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 414,
+          "lcpMs": 817,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 454
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 452,
+          "lcpMs": 765,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 452
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 452,
+        "lcpMs": 765,
+        "cls": 0.0004,
+        "tbtMs": 0,
+        "siMs": 454
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/cyber-seb-shop",
+      "baseline": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 506,
+        "lcpMs": 854,
+        "cls": 0.0005,
+        "tbtMs": 0,
+        "siMs": 570
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 453,
+          "lcpMs": 811,
+          "cls": 0.0003,
+          "tbtMs": 0,
+          "siMs": 453
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 456,
+          "lcpMs": 817,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 456
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 455,
+          "lcpMs": 816,
+          "cls": 0.0003,
+          "tbtMs": 0,
+          "siMs": 467
+        }
+      ],
+      "median": {
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 455,
+        "lcpMs": 816,
+        "cls": 0.0003,
+        "tbtMs": 0,
+        "siMs": 456
+      }
+    },
+    {
+      "mode": "desktop",
+      "route": "/worlds/eventforge",
+      "baseline": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 515,
+        "lcpMs": 839,
+        "cls": 0.0005,
+        "tbtMs": 0,
+        "siMs": 587
+      },
+      "runs": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 456,
+          "lcpMs": 834,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 456
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 456,
+          "lcpMs": 814,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 456
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 417,
+          "lcpMs": 823,
+          "cls": 0.0004,
+          "tbtMs": 0,
+          "siMs": 426
+        }
+      ],
+      "median": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 456,
+        "lcpMs": 823,
+        "cls": 0.0004,
+        "tbtMs": 0,
+        "siMs": 456
+      }
+    }
+  ],
+  "distBundles": [
+    {
+      "file": "three-BXRN6v6X.js",
+      "bytes": 531577
+    },
+    {
+      "file": "index-CO-n7FPv.js",
+      "bytes": 284826
+    },
+    {
+      "file": "index-r2_4QhU9.css",
+      "bytes": 55504
+    },
+    {
+      "file": "CinematicProjectShowcase-DdXHcfZO.js",
+      "bytes": 44766
+    },
+    {
+      "file": "portfolioData-D4wI0SAq.js",
+      "bytes": 41767
+    },
+    {
+      "file": "TechnologiesPage-D7Hogyoi.js",
+      "bytes": 31420
+    },
+    {
+      "file": "ResumeCenterPage-CzXKffB3.js",
+      "bytes": 28213
+    },
+    {
+      "file": "WorldsPage-ELD34q5B.js",
+      "bytes": 23263
+    },
+    {
+      "file": "QubiqInteractiveLab-JjGKJ2kc.js",
+      "bytes": 21904
+    },
+    {
+      "file": "EngineeringActivity-Bs6sPpBx.js",
+      "bytes": 20176
+    },
+    {
+      "file": "EngineeringTimeline-ClxQ4pD4.js",
+      "bytes": 17307
+    },
+    {
+      "file": "icons-DZOMnpDP.js",
+      "bytes": 14427
+    },
+    {
+      "file": "CaseStudyPage-3Qb2YMwS.js",
+      "bytes": 14353
+    },
+    {
+      "file": "CareerPage-DZLpNIfk.js",
+      "bytes": 14027
+    },
+    {
+      "file": "CommandCenterPage-D33JnEAw.js",
+      "bytes": 12099
+    },
+    {
+      "file": "MsaEcosystemVisualization-CzfPlH1x.js",
+      "bytes": 7761
+    },
+    {
+      "file": "ContactPage-C-pPKenb.js",
+      "bytes": 7742
+    },
+    {
+      "file": "EventForgeArchitectureDiagram-j6RfzoIm.js",
+      "bytes": 5234
+    },
+    {
+      "file": "ImpactMetrics-DsdpY2IC.js",
+      "bytes": 5198
+    },
+    {
+      "file": "QubiqBlochCanvas-D51srbGo.js",
+      "bytes": 4320
+    },
+    {
+      "file": "SfuArchitectureDiagram-DwXf4ya6.js",
+      "bytes": 3659
+    },
+    {
+      "file": "Track2GiveArchitectureDiagram-Bf5aDL6c.js",
+      "bytes": 3199
+    },
+    {
+      "file": "EditorialImage-B_FZhUNj.js",
+      "bytes": 2701
+    },
+    {
+      "file": "rolldown-runtime-DN1TCW_I.js",
+      "bytes": 96
+    }
+  ],
+  "imageOptimization": [
+    {
+      "asset": "plate_track2give_conceptual.jpg",
+      "sourceBytes": 619943,
+      "beforeFullOrWebpBytes": 216018,
+      "fullWebpBytes": 216018,
+      "mobile720Bytes": 63556
+    },
+    {
+      "asset": "plate_cyberseb_conceptual.jpg",
+      "sourceBytes": 326204,
+      "beforeFullOrWebpBytes": 110474,
+      "fullWebpBytes": 110474,
+      "mobile720Bytes": 31030
+    },
+    {
+      "asset": "plate_sfu_msa_conceptual.jpg",
+      "sourceBytes": 390527,
+      "beforeFullOrWebpBytes": 112250,
+      "fullWebpBytes": 112250,
+      "mobile720Bytes": 31364
+    },
+    {
+      "asset": "plate_eventforge_conceptual.jpg",
+      "sourceBytes": 309768,
+      "beforeFullOrWebpBytes": 102050,
+      "fullWebpBytes": 102050,
+      "mobile720Bytes": 32580
+    },
+    {
+      "asset": "plate_qubiq_conceptual.jpg",
+      "sourceBytes": 155490,
+      "beforeFullOrWebpBytes": 22670,
+      "fullWebpBytes": 22670,
+      "mobile720Bytes": 7494
+    },
+    {
+      "asset": "hybrid_closing_horizon_1795907837146.jpg",
+      "sourceBytes": 631342,
+      "beforeFullOrWebpBytes": 45574,
+      "fullWebpBytes": 45574,
+      "mobile720Bytes": 6464
+    },
+    {
+      "asset": "admin_dashboard_sfumsa.png",
+      "sourceBytes": 181583,
+      "beforeFullOrWebpBytes": 51598,
+      "fullWebpBytes": 51598,
+      "mobile720Bytes": 15178
+    },
+    {
+      "asset": "connect_interface_sfumsa.png",
+      "sourceBytes": 181499,
+      "beforeFullOrWebpBytes": 36612,
+      "fullWebpBytes": 36612,
+      "mobile720Bytes": 13360
+    },
+    {
+      "asset": "ems_interface_sfumsa.png",
+      "sourceBytes": 112985,
+      "beforeFullOrWebpBytes": 38062,
+      "fullWebpBytes": 38062,
+      "mobile720Bytes": 11386
+    },
+    {
+      "asset": "socreboard_interface_cyber-seb_shop.png",
+      "sourceBytes": 128303,
+      "beforeFullOrWebpBytes": 38194,
+      "fullWebpBytes": 38194,
+      "mobile720Bytes": 12348
+    },
+    {
+      "asset": "landing_page_track2give.jpg",
+      "sourceBytes": 28792,
+      "beforeFullOrWebpBytes": 28792,
+      "fullWebpBytes": 12140,
+      "mobile720Bytes": null
+    },
+    {
+      "asset": "scan_page_track2give.png",
+      "sourceBytes": 123089,
+      "beforeFullOrWebpBytes": 123089,
+      "fullWebpBytes": 24982,
+      "mobile720Bytes": null
+    },
+    {
+      "asset": "dashboard_page_track2give.png",
+      "sourceBytes": 99926,
+      "beforeFullOrWebpBytes": 99926,
+      "fullWebpBytes": 18998,
+      "mobile720Bytes": null
+    },
+    {
+      "asset": "ai_chef_page_track2give.png",
+      "sourceBytes": 71932,
+      "beforeFullOrWebpBytes": 71932,
+      "fullWebpBytes": 12026,
+      "mobile720Bytes": null
+    }
+  ],
+  "axe": {
+    "totalAudits": 24,
+    "maxViolations": 0
+  },
+  "regression": {
+    "routesChecked": 12,
+    "failures": 0,
+    "narrowMobile": [
+      {
+        "route": "/",
+        "scrollW": 320,
+        "clientW": 320,
+        "overflow": false
+      },
+      {
+        "route": "/worlds",
+        "scrollW": 320,
+        "clientW": 320,
+        "overflow": false
+      },
+      {
+        "route": "/technologies",
+        "scrollW": 320,
+        "clientW": 320,
+        "overflow": false
+      },
+      {
+        "route": "/command-center",
+        "scrollW": 320,
+        "clientW": 320,
+        "overflow": false
+      }
+    ],
+    "github403Resilience": {
+      "callsAfterHome": 3,
+      "callsAfterCommandCenter": 3,
+      "callsAfterReload": 3,
+      "homeShowsFallback": true,
+      "ccShowsFallback": true,
+      "requestedUrls": [
+        "https://api.github.com/users/abdullahmohammed1234",
+        "https://api.github.com/users/abdullahmohammed1234/repos?sort=pushed&per_page=30&type=owner",
+        "https://api.github.com/users/abdullahmohammed1234/events/public?per_page=8"
+      ]
+    }
+  },
+  "githubUnitTests": {
+    "total": 11,
+    "allPassed": true
+  },
+  "crossBrowser": [
+    {
+      "browser": "chromium-chrome",
+      "available": true,
+      "version": "158.0.8127.38",
+      "failures": 0
+    },
+    {
+      "browser": "chromium-msedge",
+      "available": true,
+      "version": "158.0.4370.45",
+      "failures": 0
+    },
+    {
+      "browser": "firefox",
+      "available": false,
+      "version": null,
+      "failures": null
+    },
+    {
+      "browser": "webkit",
+      "available": false,
+      "version": null,
+      "failures": null
+    }
+  ]
+}
