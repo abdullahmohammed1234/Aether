@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:4173",
-  "capturedAt": "2026-11-30T17:16:07.568Z",
+  "capturedAt": "2026-11-30T22:44:53.325Z",
   "results": [
     {
       "route": "/",
@@ -92,7 +92,7 @@
           "id": "color-contrast",
           "impact": "serious",
           "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-          "nodes": 1
+          "nodes": 3
         }
       ],
       "passes": 29,

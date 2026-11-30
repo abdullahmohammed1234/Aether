@@ -1,5 +1,5 @@
 {
-  "evaluatedAt": "2026-11-30T17:17:21.355Z",
+  "evaluatedAt": "2026-11-30T22:47:19.680Z",
   "mode": "live-run",
   "budgets": {
     "mobile": {
@@ -21,14 +21,14 @@
     {
       "mode": "mobile",
       "route": "/",
-      "perf": 97,
+      "perf": 89,
       "a11y": 100,
-      "bp": 100,
+      "bp": 96,
       "seo": 100,
-      "fcpMs": 1861,
-      "lcpMs": 2290,
-      "cls": 0.002,
-      "tbtMs": 89,
+      "fcpMs": 1918,
+      "lcpMs": 3528,
+      "cls": 0.0012,
+      "tbtMs": 24,
       "passed": true
     },
     {
@@ -38,8 +38,8 @@
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 1821,
-      "lcpMs": 3038,
+      "fcpMs": 1977,
+      "lcpMs": 3049,
       "cls": 0.0012,
       "tbtMs": 0,
       "passed": true
@@ -51,8 +51,8 @@
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 1828,
-      "lcpMs": 3540,
+      "fcpMs": 1977,
+      "lcpMs": 3468,
       "cls": 0.001,
       "tbtMs": 0,
       "passed": true
@@ -60,12 +60,12 @@
     {
       "mode": "mobile",
       "route": "/worlds/sfu-msa-platform",
-      "perf": 93,
+      "perf": 94,
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 1821,
-      "lcpMs": 3113,
+      "fcpMs": 1976,
+      "lcpMs": 2896,
       "cls": 0.0187,
       "tbtMs": 0,
       "passed": true
@@ -73,13 +73,13 @@
     {
       "mode": "desktop",
       "route": "/",
-      "perf": 99,
+      "perf": 100,
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 487,
-      "lcpMs": 863,
-      "cls": 0.0002,
+      "fcpMs": 441,
+      "lcpMs": 821,
+      "cls": 0.002,
       "tbtMs": 0,
       "passed": true
     },
@@ -90,10 +90,10 @@
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 455,
-      "lcpMs": 483,
-      "cls": 0.0032,
-      "tbtMs": 11,
+      "fcpMs": 457,
+      "lcpMs": 716,
+      "cls": 0.0005,
+      "tbtMs": 0,
       "passed": true
     },
     {
@@ -103,8 +103,8 @@
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 456,
-      "lcpMs": 956,
+      "fcpMs": 464,
+      "lcpMs": 979,
       "cls": 0.0004,
       "tbtMs": 0,
       "passed": true
@@ -116,9 +116,9 @@
       "a11y": 100,
       "bp": 100,
       "seo": 100,
-      "fcpMs": 418,
-      "lcpMs": 606,
-      "cls": 0.0019,
+      "fcpMs": 459,
+      "lcpMs": 712,
+      "cls": 0.0004,
       "tbtMs": 0,
       "passed": true
     }

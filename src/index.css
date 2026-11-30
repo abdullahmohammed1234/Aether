@@ -35,7 +35,7 @@
 /* Metric-matched local fallback faces to prevent webfont swap CLS */
 @font-face {
   font-family: 'Antonio Fallback';
-  src: local('Arial Narrow'), local('Arial');
+  src: local('Arial Narrow'), local('Liberation Sans Narrow'), local('Arial');
   size-adjust: 78%;
   ascent-override: 98%;
   descent-override: 24%;
@@ -43,7 +43,7 @@
 
 @font-face {
   font-family: 'Bodoni Fallback';
-  src: local('Georgia'), local('Times New Roman');
+  src: local('Georgia'), local('Liberation Serif'), local('Times New Roman');
   size-adjust: 97%;
   ascent-override: 95%;
   descent-override: 23%;
@@ -51,7 +51,7 @@
 
 @font-face {
   font-family: 'Manrope Fallback';
-  src: local('Segoe UI'), local('Arial');
+  src: local('Segoe UI'), local('Liberation Sans'), local('Noto Sans'), local('Arial');
   size-adjust: 101%;
   ascent-override: 97%;
   descent-override: 26%;

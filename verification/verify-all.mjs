@@ -188,6 +188,7 @@ async function main() {
       const page = await context.newPage();
       await page.goto(`${BASE}/`, { waitUntil: 'networkidle' });
       await page.locator('#live-projects').scrollIntoViewIfNeeded();
+      await page.locator('#live-projects article[data-project-id]').first().waitFor({ state: 'attached', timeout: 10000 });
       await page.waitForTimeout(400);
 
       const getShowcaseState = () =>

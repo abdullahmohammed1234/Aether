@@ -1,5 +1,5 @@
-import { lazy, Suspense, useState } from 'react';
-import { ArrowRight, ArrowUpRight, FileText, Pause, Play } from 'lucide-react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { ArrowRight, ArrowUpRight, FileText } from 'lucide-react';
 import {
   EDUCATION,
   LEADERSHIP_AND_INVOLVEMENT,
@@ -9,16 +9,18 @@ import {
   type PortfolioRoute,
 } from '../../../data/portfolioData';
 import { AVAILABILITY_CONFIG, ENGINEERING_PHILOSOPHY } from '../../../data/editorialMeta';
-import { LogoMarquee } from '../../shared/LogoMarquee';
-import { TECH_LOGOS } from '../../shared/TechLogos';
 import { EngineeringObservatory } from '../../shared/EngineeringObservatory';
 
+const HomeTechMarquee = lazy(() =>
+  import('../../shared/HomeTechMarquee').then((mod) => ({
+    default: mod.HomeTechMarquee,
+  }))
+);
 const EngineeringActivity = lazy(() =>
   import('../../shared/EngineeringActivity').then((mod) => ({
     default: mod.EngineeringActivity,
   }))
 );
-
 const CinematicProjectShowcase = lazy(() =>
   import('../../shared/CinematicProjectShowcase').then((mod) => ({
     default: mod.CinematicProjectShowcase,
@@ -31,43 +33,46 @@ interface HomePageProps {
 }
 
 export function HomePage({ onNavigate, reducedMotion = false }: HomePageProps) {
-  const [marqueePaused, setMarqueePaused] = useState(false);
+  const marqueeAnchorRef = useRef<HTMLDivElement | null>(null);
+  const showcaseAnchorRef = useRef<HTMLDivElement | null>(null);
+  const [belowFoldReady, setBelowFoldReady] = useState(false);
 
-  const featuredTechIds = [
-    'javascript',
-    'typescript',
-    'python',
-    'php',
-    'laravel',
-    'nodejs',
-    'vue',
-    'react',
-    'flutter',
-    'mysql',
-    'mongodb',
-    'azure',
-  ];
+  useEffect(() => {
+    if (belowFoldReady) return;
+    if (window.scrollY > 80) {
+      setBelowFoldReady(true);
+      return;
+    }
 
-  const compactTechItems = featuredTechIds
-    .map((id) => TECH_LOGOS.find((t) => t.id === id))
-    .filter((t): t is NonNullable<typeof t> => Boolean(t))
-    .map((tech) => (
-      <button
-        key={tech.id}
-        type="button"
-        onClick={() => onNavigate('/technologies')}
-        aria-label={`${tech.name} — explore technologies`}
-        className="group inline-flex items-center gap-3 border border-[#1B2230] bg-[#0C1018] px-4 py-2.5 text-[#B7C0D0] transition-colors duration-200 hover:border-[#648BFF]/60 hover:text-[#F0F2F5] whitespace-nowrap"
-      >
-        <span
-          className="text-[#8F9AB0] transition-colors duration-200 group-hover:text-[var(--brand-color)]"
-          style={{ '--brand-color': tech.brandColor } as React.CSSProperties}
-        >
-          {tech.renderMark('h-5 w-5')}
-        </span>
-        <span className="font-jetbrains text-xs tracking-wide">{tech.name}</span>
-      </button>
-    ));
+    const activate = () => setBelowFoldReady(true);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          activate();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '120px' }
+    );
+    if (marqueeAnchorRef.current) observer.observe(marqueeAnchorRef.current);
+    if (showcaseAnchorRef.current) observer.observe(showcaseAnchorRef.current);
+
+    window.addEventListener('scroll', activate, { passive: true, once: true });
+    window.addEventListener('pointerdown', activate, { passive: true, once: true });
+    window.addEventListener('keydown', activate, { passive: true, once: true });
+
+    // Defer offscreen chunks cleanly past initial LCP/TTI quiet window while guaranteeing idle hydration.
+    const fallbackTimer = window.setTimeout(activate, 5500);
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('scroll', activate);
+      window.removeEventListener('pointerdown', activate);
+      window.removeEventListener('keydown', activate);
+      window.clearTimeout(fallbackTimer);
+    };
+  }, [belowFoldReady]);
 
   const experienceHighlights = [
     {
@@ -121,56 +126,48 @@ export function HomePage({ onNavigate, reducedMotion = false }: HomePageProps) {
       </section>
 
       {/* 3. COMPACT TECHNOLOGY LOGO MARQUEE */}
-      <section className="border-b border-[#1B2230] bg-[#080A0F] py-9 md:py-10">
-        <div className="mx-auto mb-5 flex max-w-[1420px] flex-wrap items-center justify-between gap-3 px-5 sm:px-6 lg:px-12">
-          <span className="font-jetbrains text-xs text-[#B7C0D0]">
-            Core Technologies &amp; Languages
-          </span>
-          <div className="flex items-center gap-4">
-            {!reducedMotion && (
-              <button
-                type="button"
-                onClick={() => setMarqueePaused((p) => !p)}
-                aria-pressed={marqueePaused}
-                className="inline-flex items-center gap-1.5 font-jetbrains text-xs text-[#B7C0D0] transition-colors hover:text-[#F0F2F5]"
-              >
-                {marqueePaused ? <Play className="h-3.5 w-3.5" /> : <Pause className="h-3.5 w-3.5" />}
-                {marqueePaused ? 'Resume' : 'Pause'}
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={() => onNavigate('/technologies')}
-              className="inline-flex items-center gap-1 font-jetbrains text-xs text-[#75D8E9] underline-offset-4 hover:underline"
-            >
-              Full Technology Index
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </button>
-          </div>
-        </div>
-
-        <LogoMarquee
-          items={compactTechItems}
-          direction="left"
-          durationSeconds={42}
-          paused={marqueePaused}
-          reducedMotion={reducedMotion}
-          ariaLabel="Core engineering technologies marquee"
-        />
-      </section>
+      <div ref={marqueeAnchorRef}>
+        {belowFoldReady ? (
+          <Suspense
+            fallback={
+              <section
+                aria-label="Core engineering technologies marquee"
+                className="min-h-[156px] border-b border-[#1B2230] bg-[#080A0F] py-9 md:py-10"
+              />
+            }
+          >
+            <HomeTechMarquee onNavigate={onNavigate} reducedMotion={reducedMotion} />
+          </Suspense>
+        ) : (
+          <section
+            aria-label="Core engineering technologies marquee"
+            className="min-h-[156px] border-b border-[#1B2230] bg-[#080A0F] py-9 md:py-10"
+          />
+        )}
+      </div>
 
       {/* 4. CINEMATIC LIVE PROJECT SHOWCASE */}
-      <Suspense
-        fallback={
+      <div ref={showcaseAnchorRef}>
+        {belowFoldReady ? (
+          <Suspense
+            fallback={
+              <section
+                id="live-projects"
+                aria-label="Cinematic project showcase loading"
+                className="min-h-[680px] border-b border-[#1B2230] bg-[#080A0F]"
+              />
+            }
+          >
+            <CinematicProjectShowcase onNavigate={onNavigate} reducedMotion={reducedMotion} />
+          </Suspense>
+        ) : (
           <section
             id="live-projects"
-            aria-label="Cinematic project showcase loading"
+            aria-label="Cinematic project showcase"
             className="min-h-[680px] border-b border-[#1B2230] bg-[#080A0F]"
           />
-        }
-      >
-        <CinematicProjectShowcase onNavigate={onNavigate} reducedMotion={reducedMotion} />
-      </Suspense>
+        )}
+      </div>
 
       {/* Compact public engineering signal */}
       <section className="border-b border-[#1B2230] bg-[#080A0F] px-5 py-14 sm:px-6 md:py-16 lg:px-12">

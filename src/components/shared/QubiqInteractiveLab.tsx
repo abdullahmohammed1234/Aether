@@ -124,7 +124,7 @@ export function QubiqInteractiveLab({
         requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
         cancelIdleCallback?: (id: number) => void;
       };
-      const delay = window.innerWidth < 768 ? 3200 : 250;
+      const delay = window.innerWidth < 768 ? 4500 : 2600;
       timerId = window.setTimeout(() => {
         if (cancelled) return;
         if (typeof win.requestIdleCallback === 'function') {

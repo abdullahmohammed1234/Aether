@@ -3,24 +3,6 @@ import App from './App.tsx';
 import './index.css';
 import { initTelemetry } from './services/telemetry';
 
-// Activate preloaded non-render-blocking Google Fonts stylesheet without inline HTML onload handlers (strict-CSP compatible).
-const fontsLink = typeof document !== 'undefined'
-  ? document.getElementById('aether-fonts-css') as HTMLLinkElement | null
-  : null;
-if (fontsLink) {
-  if (fontsLink.sheet) {
-    fontsLink.media = 'all';
-  } else {
-    fontsLink.addEventListener('load', () => {
-      fontsLink.media = 'all';
-    }, { once: true });
-    // Safety fallback if load fired prior to listener attachment
-    window.setTimeout(() => {
-      if (fontsLink.media === 'print') fontsLink.media = 'all';
-    }, 150);
-  }
-}
-
 // Warm lazy case-study chunk and lead plate in parallel with initial hydration on direct deep links.
 const pathname = typeof window !== 'undefined' ? window.location.pathname.replace(/\/+$/, '') : '';
 initTelemetry(pathname || '/');
