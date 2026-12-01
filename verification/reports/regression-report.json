@@ -1,6 +1,6 @@
 {
   "base": "http://127.0.0.1:4173",
-  "capturedAt": "2026-11-30T22:42:58.780Z",
+  "capturedAt": "2026-12-01T02:42:13.470Z",
   "routes": [
     {
       "route": "/",
@@ -14,7 +14,7 @@
       "twitterCard": "summary_large_image",
       "twitterImage": "http://127.0.0.1:4173/og-image.jpg",
       "h1": "ABDALLA ELBORAEI",
-      "imgCount": 1,
+      "imgCount": 2,
       "brokenImgs": [],
       "hasLdJson": true,
       "overflow": false,

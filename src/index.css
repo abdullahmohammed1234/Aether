@@ -158,3 +158,37 @@
     transform: translateY(0);
   }
 }
+
+@keyframes aether-hero-portrait-in {
+  from {
+    opacity: 0.86;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:root {
+  --header-height: 4.3125rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-height: 4.5rem;
+  }
+
+  .aether-hero-stage {
+    min-height: clamp(620px, 76vh, 780px);
+    min-height: clamp(620px, 76svh, 780px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .aether-hero-stage {
+    min-height: calc(100vh - var(--header-height));
+    min-height: calc(100svh - var(--header-height));
+  }
+}

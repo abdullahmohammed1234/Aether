@@ -13,6 +13,7 @@ export type PortfolioRoute =
   | '/contact';
 
 export const PORTFOLIO_ASSETS = {
+  heroPortrait: '/src/assets/images/me.jpg',
   heroMonolith: '/src/assets/images/hybrid_monolith_hero_1795907835506.jpg',
   closingHorizon: '/src/assets/images/hybrid_closing_horizon_1795907837146.jpg',
   projectSfuMsa: '/src/assets/images/plate_sfu_msa_conceptual.jpg',

@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-11-30T22:47:18.562Z",
+  "testedAt": "2026-12-01T02:26:26.737Z",
   "results": [
     {
       "browser": "chromium-chrome",
@@ -10,7 +10,7 @@
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 1,
+          "imgCount": 2,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
@@ -211,7 +211,7 @@
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 1,
+          "imgCount": 2,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
@@ -417,7 +417,7 @@
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 1,
+          "imgCount": 2,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
@@ -617,7 +617,7 @@
           "route": "/",
           "h1": "ABDALLA ELBORAEI",
           "overflowMobile": false,
-          "imgCount": 1,
+          "imgCount": 2,
           "brokenImgs": [],
           "pageErrors": [],
           "failedLocal": []
